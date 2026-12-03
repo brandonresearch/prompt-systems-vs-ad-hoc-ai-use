@@ -1,1 +1,1 @@
-# prompt-systems-vs.-ad-hoc-ai-use-a-structural-comparison
+# Prompt Systems vs. Ad-Hoc AI Use: A Structural Comparison
